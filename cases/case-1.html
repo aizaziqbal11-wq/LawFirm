@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Illegal Possession — Residential Property | Case Review | Satti Law Associates</title>
+<meta name="description" content="Full case review: How Satti Law Associates restored ownership of a fraudulently seized residential property in Gulshan-e-Iqbal, Karachi.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%230B1F3A'/><rect x='4' y='4' width='56' height='56' fill='none' stroke='%23C8A45C' stroke-width='2'/><text x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23C8A45C' text-anchor='middle'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+  /* ============================================================
+     CASE DETAIL PAGE STYLES
+     Shared across all /cases/case-N.html pages.
+     When adding more case pages, copy this <style> block verbatim.
+  ============================================================ */
+
+  /* Two-column layout: article body + sticky sidebar */
+  .case-detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 48px;
+    align-items: start;
+  }
+
+  /* Sticky sidebar */
+  .case-sidebar {
+    position: sticky;
+    top: 100px;
+  }
+
+  /* Sidebar summary card */
+  .case-summary-card {
+    background: var(--navy);
+    padding: 28px;
+    margin-bottom: 24px;
+  }
+
+  .case-summary-card h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(200,164,92,0.25);
+  }
+
+  .case-detail-row {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin-bottom: 16px;
+  }
+
+  .case-detail-row:last-child { margin-bottom: 0; }
+
+  .case-detail-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+  }
+
+  .case-detail-value {
+    font-size: 14px;
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.5;
+  }
+
+  /* Outcome badge in sidebar */
+  .case-verdict {
+    background: rgba(45,122,45,0.15);
+    border: 1px solid rgba(45,122,45,0.4);
+    padding: 14px 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .case-verdict i { color: #5fc45f; font-size: 15px; margin-top: 2px; flex-shrink: 0; }
+
+  .case-verdict p {
+    font-size: 13px;
+    font-weight: 600;
+    color: #a3e0a3;
+    line-height: 1.5;
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  /* CTA box in sidebar */
+  .sidebar-cta {
+    background: var(--off-white);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--gold);
+    padding: 24px;
+  }
+
+  .sidebar-cta h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+
+  .sidebar-cta p {
+    font-size: 13px;
+    color: var(--text-mid);
+    line-height: 1.65;
+    margin-bottom: 18px;
+  }
+
+  .sidebar-cta .btn-primary {
+    display: block;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Article body sections */
+  .case-article h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--navy);
+    margin-bottom: 16px;
+    margin-top: 44px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .case-article h2:first-child { margin-top: 0; }
+
+  .case-article p {
+    font-size: 15px;
+    color: var(--text-mid);
+    line-height: 1.85;
+    margin-bottom: 16px;
+  }
+
+  .case-article p:last-child { margin-bottom: 0; }
+
+  /* Highlighted insight block */
+  .case-insight {
+    background: var(--off-white);
+    border-left: 4px solid var(--gold);
+    padding: 20px 24px;
+    margin: 28px 0;
+  }
+
+  .case-insight .insight-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .case-insight p {
+    font-size: 15px;
+    color: var(--navy);
+    font-weight: 500;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  /* Process steps */
+  .process-steps {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    counter-reset: step-counter;
+  }
+
+  .process-steps li {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 18px;
+    align-items: flex-start;
+    counter-increment: step-counter;
+  }
+
+  .step-num {
+    width: 32px;
+    height: 32px;
+    background: var(--navy);
+    color: var(--gold);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .step-text {
+    font-size: 14px;
+    color: var(--text-mid);
+    line-height: 1.7;
+    padding-top: 6px;
+  }
+
+  /* Back link */
+  .case-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    text-decoration: none;
+    margin-bottom: 36px;
+    transition: color 0.2s;
+  }
+
+  .case-back-link:hover { color: var(--gold); }
+  .case-back-link i { font-size: 11px; }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .case-detail-layout { grid-template-columns: 1fr; }
+    .case-sidebar { position: static; }
+  }
+</style>
+</head>
+<body>
+<div class="page-transition-bar" id="pageTransitionBar"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-chevron-up"></i></div>
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../index.html">
+      <div class="logo-emblem">S&amp;L</div>
+      <div class="logo-text"><div class="logo-name">Satti Law Associates</div><div class="logo-sub">Advocates &amp; Legal Consultants</div></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../practice-areas.html">Practice Areas</a></li>
+      <li><a href="../cases.html" class="nav-active">Cases</a></li>
+      <li><a href="../team.html">Team</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../faq.html">FAQs</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a href="https://www.facebook.com/people/Satti-Law-Associates/61560394114300/" target="_blank" title="Facebook" style="font-size:16px;color:rgba(255,255,255,0.6);transition:color 0.2s;" onmouseover="this.style.color='#1877f2'" onmouseout="this.style.color='rgba(255,255,255,0.6)'"><i class="fab fa-facebook-f"></i></a></li>
+      <li><a class="btn-consult" href="../contact.html">Book Consultation</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a><a href="../about.html">About Us</a><a href="../practice-areas.html">Practice Areas</a>
+  <a href="../cases.html">Cases</a><a href="../team.html">Our Team</a><a href="../blog.html">Legal Blog</a>
+  <a href="../faq.html">FAQs</a><a href="../contact.html">Contact</a>
+  <a class="btn-consult" href="../contact.html">📞 Book Consultation</a>
+</div>
+<div class="floating-btns">
+  <a class="float-btn float-fb" href="https://www.facebook.com/people/Satti-Law-Associates/61560394114300/" target="_blank"><i class="fab fa-facebook-f"></i><span class="float-tooltip">Facebook</span></a>
+  <a class="float-btn float-wa" href="https://wa.me/923001234567"><i class="fab fa-whatsapp"></i><span class="float-tooltip">WhatsApp</span></a>
+  <a class="float-btn float-call" href="tel:+923001234567"><i class="fas fa-phone"></i><span class="float-tooltip">Call Now</span></a>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a><span>/</span>
+        <a href="../cases.html">Case Results</a><span>/</span>
+        <span class="current">Illegal Possession — Residential Property</span>
+      </div>
+      <div style="margin-bottom:14px;">
+        <span style="display:inline-block;padding:5px 14px;font-size:10px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;font-family:'DM Sans',sans-serif;border:1.5px solid var(--gold);color:var(--gold);">Property Law</span>
+      </div>
+      <h1 style="font-size:clamp(28px,4vw,46px);max-width:820px;">Illegal Possession &amp; Fraudulent Title Transfer — Residential Property, Gulshan-e-Iqbal</h1>
+      <p style="max-width:680px;">Karachi Civil Court &nbsp;|&nbsp; 2023 &nbsp;|&nbsp; Declaratory Suit with Interim Injunction</p>
+    </div>
+  </div>
+</div>
+
+<!-- Case Detail Body -->
+<section class="section-pad">
+  <div class="container">
+    <a href="../cases.html" class="case-back-link"><i class="fas fa-arrow-left"></i> Back to All Cases</a>
+
+    <div class="case-detail-layout">
+
+      <!-- Main Article -->
+      <article class="case-article">
+
+        <h2>Case Background</h2>
+        <p>Our client, a middle-aged homeowner residing in Gulshan-e-Iqbal Block 13-D, had purchased his residential property in 2009 through a registered sale deed executed before the relevant Sub-Registrar. The property — a double-storey house — had been in continuous, peaceful possession of the client and his family for over thirteen years.</p>
+        <p>In early 2023, the client discovered that a third party had obtained a purported sale deed in their favour through fraudulent means, claiming to have purchased the same property from a different person — one who had no legal title or authority to sell. This fictitious seller had exploited the client's extended absence from Karachi during a family bereavement to forge documents and present them before a cooperative official, securing a fraudulent mutation in the revenue records.</p>
+        <p>Within weeks of obtaining the fraudulent mutation, the adverse party arrived at the property with hired persons, threatening to physically dispossess the client and his family. The situation was urgent: without immediate legal intervention, the client risked both losing his home and having the fraudulent title further entrenched through additional legal transactions.</p>
+
+        <h2>Legal Challenge</h2>
+        <p>The case presented several compounding legal difficulties. First, the fraudulent mutation had already been recorded in the revenue records, giving the adverse party an ostensible — though false — claim of title. Under Pakistani property law, a mutation entry, while not conclusive proof of title, carries evidentiary weight and can confuse the factual matrix before a civil court.</p>
+        <p>Second, the forger had ensured the fraudulent sale deed was registered, adding a further layer of apparent legitimacy. Challenging a registered instrument requires forensic evidence and a clear legal basis, as courts must balance the principle of the finality of registered documents against the equitable right of a genuine owner to reclaim what is his.</p>
+        <p>Third, there was an urgent risk of irreparable harm — any further alienation of the property, such as a mortgage or subsequent sale to a bona fide purchaser for value, could significantly complicate the recovery of title.</p>
+
+        <div class="case-insight">
+          <div class="insight-label">Key Legal Principle</div>
+          <p>"Fraud unravels everything. A registered document procured by forgery confers no title and is liable to cancellation under Section 39 of the Specific Relief Act, 1877, read with Section 53-A of the Transfer of Property Act."</p>
+        </div>
+
+        <h2>Strategy Used</h2>
+        <p>Our strategy was built on two parallel tracks — a civil track to secure title and an interim track to immediately freeze the status quo pending the full hearing of the suit.</p>
+        <p>We filed a <strong>Declaratory Suit</strong> under Section 42 of the Specific Relief Act, 1877, seeking a declaration that our client was the lawful owner of the property and that the fraudulent sale deed and consequent mutation were void, illegal, and of no legal effect. The suit was accompanied by a prayer for <strong>cancellation of the fraudulent instrument</strong> under Section 39 of the same Act.</p>
+        <p>Simultaneously, we moved an urgent application for an <strong>ad interim injunction</strong> under Order XXXIX Rules 1 and 2 of the Code of Civil Procedure, 1908, restraining the adverse party and all persons claiming through them from interfering with the client's possession or alienating the property in any manner.</p>
+        <p>We also filed a <strong>criminal complaint under PPC Section 420</strong> (cheating and dishonestly inducing delivery of property) and Section 468 (forgery for purpose of cheating) before the concerned Judicial Magistrate, ensuring parallel criminal accountability for the fraudsters.</p>
+
+        <h2>Legal Process</h2>
+        <ol class="process-steps">
+          <li><div class="step-num">01</div><div class="step-text"><strong>Documentation &amp; Investigation:</strong> We gathered the client's original registered sale deed (2009), property tax records, utility bills, and photographs establishing continuous possession. A forensic document examiner was engaged to analyse the signatures on the fraudulent deed.</div></li>
+          <li><div class="step-num">02</div><div class="step-text"><strong>Filing of Suit:</strong> Declaratory suit filed in Karachi Civil Court with all supporting documents. The plaint carefully traced the chain of title from the original transfer through to our client's purchase, making it abundantly clear that the purported vendor in the fraudulent deed had no title to convey.</div></li>
+          <li><div class="step-num">03</div><div class="step-text"><strong>Urgent Injunction Hearing:</strong> At the first hearing, we presented the forensic expert's preliminary opinion confirming signature forgery, alongside the full title documents of our client. The court, upon satisfaction of the prima facie case and balance of convenience, granted an <em>ad interim</em> injunction the same day.</div></li>
+          <li><div class="step-num">04</div><div class="step-text"><strong>Service &amp; Appearance of Adverse Party:</strong> The defendants were served and appeared through counsel. They challenged the maintainability of the suit, arguing that a registered deed could not be cancelled on mere averments of forgery. We opposed this objection successfully, citing binding precedents of the Superior Courts of Pakistan on fraudulent transfers.</div></li>
+          <li><div class="step-num">05</div><div class="step-text"><strong>Evidence Stage:</strong> Forensic evidence of forged signatures was formally placed on record through an expert witness. Revenue officers were summoned and cross-examined regarding the mutation process. The irregularities in the mutation proceedings — including the absence of any notice to the actual possessor — were exposed.</div></li>
+          <li><div class="step-num">06</div><div class="step-text"><strong>Decree:</strong> The court decreed the suit in favour of our client, declaring him to be the lawful owner, ordering the cancellation of the fraudulent sale deed, and directing the Revenue Department to expunge the fraudulent mutation and restore our client's entry in the revenue records.</div></li>
+        </ol>
+
+        <h2>Outcome / Result</h2>
+        <p>The civil court passed a comprehensive decree in our client's favour. The fraudulent sale deed was formally cancelled and declared void ab initio. The mutation effected on the basis of that deed was ordered to be expunged from the revenue records, and our client's original title was restored and confirmed by the court.</p>
+        <p>Our client and his family retained uninterrupted possession of their home throughout the proceedings, protected by the ad interim injunction secured at the first hearing. The parallel criminal complaint resulted in the arrest of the primary fraudster, with trial proceedings ongoing before the Judicial Magistrate.</p>
+        <p>Total time from filing to final decree: approximately eleven months.</p>
+
+        <div class="case-insight">
+          <div class="insight-label">Key Legal Insight</div>
+          <p>In property fraud cases, the single most critical intervention is the immediate securing of an interim injunction at the first hearing. Every day without an injunction is an opportunity for the fraudster to further cloud the title. Speed of filing and strength of the initial application often determine the ultimate outcome.</p>
+        </div>
+
+        <h2>Key Legal Insight</h2>
+        <p>This case illustrates a growing pattern of property fraud in Karachi — the fabrication of a fictitious prior owner who purportedly sells to the fraudster, creating a paper trail that mimics a genuine transaction. The defence against this pattern relies on establishing the client's own unbroken title from original registration, combined with forensic evidence and revenue record analysis.</p>
+        <p>Property owners should be aware that a mutation entry is not proof of ownership. Under Pakistani law, title is established by the registered sale deed and its predecessors in title — not the mutation alone. Anyone who relies solely on a mutation to claim ownership without a proper registered document can be challenged.</p>
+        <p>If you or someone you know is facing a similar property dispute or believes their title has been fraudulently attacked, we urge prompt legal consultation. In these matters, delay is the enemy of justice.</p>
+
+      </article>
+      <!-- End Main Article -->
+
+      <!-- Sidebar -->
+      <aside class="case-sidebar">
+        <div class="case-summary-card">
+          <h3>Case Summary</h3>
+          <div class="case-detail-row">
+            <span class="case-detail-label">Case Type</span>
+            <span class="case-detail-value">Property Law — Declaratory Suit</span>
+          </div>
+          <div class="case-detail-row">
+            <span class="case-detail-label">Court / Jurisdiction</span>
+            <span class="case-detail-value">Karachi Civil Court, Sindh</span>
+          </div>
+          <div class="case-detail-row">
+            <span class="case-detail-label">Year</span>
+            <span class="case-detail-value">2023</span>
+          </div>
+          <div class="case-detail-row">
+            <span class="case-detail-label">Duration</span>
+            <span class="case-detail-value">Approx. 11 months (Filing to Decree)</span>
+          </div>
+          <div class="case-detail-row">
+            <span class="case-detail-label">Laws Applied</span>
+            <span class="case-detail-value">Specific Relief Act, 1877 (Ss. 39, 42) · Transfer of Property Act · CPC Order XXXIX · PPC Ss. 420, 468</span>
+          </div>
+          <div class="case-verdict">
+            <i class="fas fa-check-circle"></i>
+            <p>Ownership Restored — Fraudulent Deed Cancelled &amp; Mutation Expunged</p>
+          </div>
+        </div>
+
+        <div class="sidebar-cta">
+          <h4>Facing a Similar Issue?</h4>
+          <p>Property fraud requires immediate legal action. Our team is experienced in urgent injunctions and title restoration across all courts in Sindh.</p>
+          <a href="../contact.html" class="btn-primary">Book a Consultation</a>
+        </div>
+      </aside>
+      <!-- End Sidebar -->
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="nav-logo" href="../index.html" style="margin-bottom:8px;text-decoration:none;display:inline-flex;">
+          <div class="logo-emblem">S&amp;L</div>
+          <div class="logo-text"><div class="logo-name">Satti Law Associates</div><div class="logo-sub">Advocates &amp; Legal Consultants</div></div>
+        </a>
+        <p>A trusted law firm serving Karachi. Professional legal representation in criminal, civil, family, property, and corporate matters across all courts of Sindh.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/people/Satti-Law-Associates/61560394114300/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/923001234567" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul>
+        <li><a href="../index.html">Home</a></li><li><a href="../about.html">About Us</a></li>
+        <li><a href="../practice-areas.html">Practice Areas</a></li><li><a href="../cases.html">Case Results</a></li>
+        <li><a href="../team.html">Our Team</a></li><li><a href="../blog.html">Legal Blog</a></li>
+        <li><a href="../faq.html">FAQs</a></li><li><a href="../contact.html">Contact Us</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Practice Areas</h4><ul>
+        <li><a href="../practice-areas.html">Criminal Defence</a></li><li><a href="../practice-areas.html">Family Law</a></li>
+        <li><a href="../practice-areas.html">Property Disputes</a></li><li><a href="../practice-areas.html">Civil Litigation</a></li>
+        <li><a href="../practice-areas.html">Corporate Law</a></li><li><a href="../practice-areas.html">Bail Applications</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact Info</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Office No. 412, Timber Market Complex, M.A. Jinnah Road, Saddar, Karachi</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><span><a href="tel:+923001234567" style="color:inherit;text-decoration:none;">+92 300 123 4567</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@sattilawassociates.com" style="color:inherit;text-decoration:none;">info@sattilawassociates.com</a></span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 9:00 AM – 6:00 PM</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Satti Law Associates. All Rights Reserved. | Advocates &amp; Legal Consultants, Karachi, Pakistan</p>
+      <div class="footer-bottom-links">
+        <a href="../privacy.html">Privacy Policy</a><a href="../privacy.html">Terms of Service</a><a href="../contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="../js/scripts.js"></script>
+</body>
+</html>
